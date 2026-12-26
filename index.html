@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyStyle AI — Your Daily Fashion Concierge</title>
+  <meta name="description" content="High-tech personal stylist. Digital wardrobe, daily outfit suggestions, AI try-on, Style DNA, and packing lists. Built for real everyday use.">
+  <meta name="theme-color" content="#080706">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo" data-page="home">MyStyle<span>AI</span></a>
+  <nav class="nav-links">
+    <a href="#" data-page="home" class="active">Home</a>
+    <a href="#" data-page="wardrobe">Wardrobe</a>
+    <a href="#" data-page="studio">Studio</a>
+    <a href="#" data-page="daily">Daily Look</a>
+    <a href="#" data-page="tryon">Try-On</a>
+    <a href="#" data-page="dna">Style DNA</a>
+    <a href="#" data-page="saved">Saved</a>
+    <a href="#" data-page="packing">Packing</a>
+    <a href="#" data-page="profile">Profile</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="mobile-menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="close" id="closeMenu">✕</button>
+  <a href="#" data-page="home">Home</a>
+  <a href="#" data-page="wardrobe">Wardrobe</a>
+  <a href="#" data-page="studio">Outfit Studio</a>
+  <a href="#" data-page="daily">Daily Look</a>
+  <a href="#" data-page="tryon">AI Try-On</a>
+  <a href="#" data-page="dna">Style DNA</a>
+  <a href="#" data-page="saved">Saved Looks</a>
+  <a href="#" data-page="packing">Packing</a>
+  <a href="#" data-page="profile">Profile</a>
+</div>
+
+<!-- ════ HOME ════ -->
+<section class="page active" id="page-home">
+  <div class="hero">
+    <div class="hero-content">
+      <span class="eyebrow" id="homeGreeting">Good day</span>
+      <h1>Your wardrobe,<br><em>smarter every day.</em></h1>
+      <p>A modern personal stylist that lives with your real clothes. Daily suggestions, virtual try-on, and a clear picture of your style — built for everyday life.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-page="daily">What should I wear?</button>
+        <button class="btn btn-secondary" data-page="wardrobe">Open Wardrobe</button>
+      </div>
+      <div class="hero-stats">
+        <div><strong id="homePieces">0</strong><span>Pieces</span></div>
+        <div><strong id="homeLooks">0</strong><span>Looks</span></div>
+        <div><strong>AI</strong><span>Always on</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-label">Daily Concierge</div>
+        <h2>Dress with<br>clarity.</h2>
+        <p>Mood, weather, and the clothes you already own — turned into clear decisions.</p>
+        <div class="hero-card-footer">
+          <span>MyStyle AI</span>
+          <span>2026</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:0">
+    <div class="container">
+      <div id="homeQuickLook" class="card" style="margin-bottom:2rem"></div>
+
+      <div class="section-header">
+        <span class="eyebrow">Everything you need</span>
+        <h2>Built for daily use</h2>
+        <p>From morning decisions to trip packing — one calm, high-tech place for your style.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card" data-page="daily">
+          <span class="num">01</span>
+          <div class="icon">◎</div>
+          <h3>Daily Look</h3>
+          <p>Mood + weather aware outfit ideas drawn only from your wardrobe. Fast decisions every morning.</p>
+          <span class="link">Open →</span>
+        </div>
+        <div class="feature-card" data-page="wardrobe">
+          <span class="num">02</span>
+          <div class="icon">◇</div>
+          <h3>Digital Wardrobe</h3>
+          <p>Photograph and organize every piece. Your real closet, searchable and ready to style.</p>
+          <span class="link">Open →</span>
+        </div>
+        <div class="feature-card" data-page="studio">
+          <span class="num">03</span>
+          <div class="icon">✧</div>
+          <h3>Outfit Studio</h3>
+          <p>Layer pieces visually. Build complete looks and save the ones that work.</p>
+          <span class="link">Create →</span>
+        </div>
+        <div class="feature-card" data-page="tryon">
+          <span class="num">04</span>
+          <div class="icon">◈</div>
+          <h3>AI Try-On</h3>
+          <p>See how a garment looks on you before you buy or pack. Real AI generation.</p>
+          <span class="link">Try →</span>
+        </div>
+        <div class="feature-card" data-page="dna">
+          <span class="num">05</span>
+          <div class="icon">⬡</div>
+          <h3>Style DNA</h3>
+          <p>A living score of your taste — diversity, creativity, consistency — and how it evolves.</p>
+          <span class="link">Discover →</span>
+        </div>
+        <div class="feature-card" data-page="packing">
+          <span class="num">06</span>
+          <div class="icon">▣</div>
+          <h3>Smart Packing</h3>
+          <p>Generate packing lists from your actual wardrobe for any trip length.</p>
+          <span class="link">Plan →</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ WARDROBE ════ -->
+<section class="page" id="page-wardrobe">
+  <div class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Digital Closet</span>
+        <h2>My Wardrobe</h2>
+        <p id="wardrobeCount">0 pieces</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-chip active" data-filter="all" onclick="setWardrobeFilter('all')">All</button>
+        <button class="filter-chip" data-filter="top" onclick="setWardrobeFilter('top')">Tops</button>
+        <button class="filter-chip" data-filter="bottom" onclick="setWardrobeFilter('bottom')">Bottoms</button>
+        <button class="filter-chip" data-filter="shoes" onclick="setWardrobeFilter('shoes')">Shoes</button>
+        <button class="filter-chip" data-filter="outer" onclick="setWardrobeFilter('outer')">Outer</button>
+        <button class="filter-chip" data-filter="accessory" onclick="setWardrobeFilter('accessory')">Accessories</button>
+      </div>
+
+      <div class="card" style="max-width:460px;margin:0 auto 2rem">
+        <h3 class="card-title">Add a piece</h3>
+        <p class="card-sub">Clear photo on a simple background works best.</p>
+        <form id="addClothingForm">
+          <div class="form-group">
+            <label>Name</label>
+            <input class="form-control" id="clothName" placeholder="e.g. Soft beige sweater" required>
+          </div>
+          <div class="form-group">
+            <label>Category</label>
+            <select class="form-control" id="clothCategory" required>
+              <option value="">Choose…</option>
+              <option value="top">Top</option>
+              <option value="bottom">Bottom</option>
+              <option value="shoes">Shoes</option>
+              <option value="outer">Outerwear</option>
+              <option value="accessory">Accessory</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Color / Tone</label>
+            <input class="form-control" id="clothColor" placeholder="e.g. Olive">
+          </div>
+          <div class="form-group">
+            <label>Photo</label>
+            <input type="file" id="clothFile" accept="image/jpeg,image/png,image/webp" required>
+            <img id="clothPreview" class="hidden" style="margin-top:0.7rem;max-height:150px;border-radius:8px;border:1px solid var(--border)">
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Add to Wardrobe</button>
+        </form>
+      </div>
+
+      <div id="wardrobeEmpty" class="empty-state">
+        <div class="icon">◇</div>
+        <h3>Your closet is empty</h3>
+        <p>Add the pieces you wear most. Start with 5–8 items.</p>
+      </div>
+      <div class="wardrobe-grid" id="wardrobeGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ STUDIO ════ -->
+<section class="page" id="page-studio">
+  <div class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Atelier</span>
+        <h2>Outfit Studio</h2>
+        <p>Compose looks layer by layer from your wardrobe.</p>
+      </div>
+      <div class="studio-layout">
+        <div class="outfit-canvas">
+          <div class="outfit-layers">
+            <div class="layer-slot" id="layer-outer"><span>Outerwear</span></div>
+            <div class="layer-slot" id="layer-top"><span>Top</span></div>
+            <div class="layer-slot" id="layer-bottom"><span>Bottom</span></div>
+            <div class="layer-slot" id="layer-shoes"><span>Shoes</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Build the look</h3>
+          <p class="card-sub">Select pieces, name it, save.</p>
+          <div class="form-group">
+            <label>Look name</label>
+            <input class="form-control" id="outfitName" placeholder="e.g. Monday calm">
+          </div>
+          <div class="form-group">
+            <label>Occasion</label>
+            <select class="form-control" id="outfitOccasion">
+              <option value="everyday">Everyday</option>
+              <option value="work">Work</option>
+              <option value="weekend">Weekend</option>
+              <option value="evening">Evening</option>
+              <option value="travel">Travel</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Outerwear</label>
+            <select class="form-control" id="sel-outer"><option value="">None</option></select>
+          </div>
+          <div class="form-group">
+            <label>Top</label>
+            <select class="form-control" id="sel-top"><option value="">Choose…</option></select>
+          </div>
+          <div class="form-group">
+            <label>Bottom</label>
+            <select class="form-control" id="sel-bottom"><option value="">Choose…</option></select>
+          </div>
+          <div class="form-group">
+            <label>Shoes</label>
+            <select class="form-control" id="sel-shoes"><option value="">Choose…</option></select>
+          </div>
+          <button class="btn btn-primary" style="width:100%" id="saveOutfitBtn">Save Look</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ DAILY LOOK ════ -->
+<section class="page" id="page-daily">
+  <div class="section">
+    <div class="container" style="max-width:700px">
+      <div class="section-header">
+        <span class="eyebrow">Morning Concierge</span>
+        <h2>What should I wear?</h2>
+        <p>Mood + weather + your real clothes = one clear suggestion.</p>
+      </div>
+
+      <div class="daily-look-card">
+        <div class="weather-hint" id="weatherHint">Checking weather…</div>
+
+        <h3 style="font-size:1.25rem;margin-bottom:0.8rem;color:var(--cream)">Occasion</h3>
+        <div class="occasion-bar">
+          <button class="occasion-chip active" data-occasion="everyday">Everyday</button>
+          <button class="occasion-chip" data-occasion="work">Work</button>
+          <button class="occasion-chip" data-occasion="weekend">Weekend</button>
+          <button class="occasion-chip" data-occasion="evening">Evening</button>
+        </div>
+
+        <h3 style="font-size:1.25rem;margin:1.2rem 0 0.6rem;color:var(--cream)">How do you want to feel?</h3>
+        <div class="mood-grid">
+          <button class="mood-btn" data-mood="confident">Confident</button>
+          <button class="mood-btn" data-mood="calm">Calm</button>
+          <button class="mood-btn" data-mood="creative">Creative</button>
+          <button class="mood-btn" data-mood="romantic">Romantic</button>
+          <button class="mood-btn" data-mood="powerful">Powerful</button>
+        </div>
+        <button class="btn btn-primary" id="generateDaily" style="margin-top:0.8rem">Generate Today’s Look</button>
+      </div>
+      <div id="dailyResult"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ TRY-ON ════ -->
+<section class="page" id="page-tryon">
+  <div class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Virtual Fitting</span>
+        <h2>AI Try-On</h2>
+        <p>Upload your photo and a garment. See the result in seconds.</p>
+      </div>
+      <form id="tryonForm">
+        <div class="tryon-layout">
+          <div>
+            <label style="display:block;margin-bottom:0.5rem;font-size:0.75rem;letter-spacing:0.05em;text-transform:uppercase;color:var(--text-muted)">Your photo</label>
+            <div class="preview-box" id="personBox">
+              <div class="placeholder">Clear photo of you</div>
+              <img id="personPrev" class="hidden">
+            </div>
+            <input type="file" id="personFile" accept="image/*" style="margin-top:0.7rem">
+          </div>
+          <div>
+            <label style="display:block;margin-bottom:0.5rem;font-size:0.75rem;letter-spacing:0.05em;text-transform:uppercase;color:var(--text-muted)">Garment</label>
+            <div class="preview-box" id="garmentBox">
+              <div class="placeholder">Photo of the clothing</div>
+              <img id="garmentPrev" class="hidden">
+            </div>
+            <input type="file" id="garmentFile" accept="image/*" style="margin-top:0.7rem">
+          </div>
+        </div>
+        <div class="form-group" style="max-width:420px;margin:1.3rem auto 0">
+          <label>Description (optional)</label>
+          <input class="form-control" id="garmentDesc" placeholder="e.g. navy wool coat">
+        </div>
+        <div style="text-align:center;margin-top:1.4rem">
+          <button type="submit" class="btn btn-primary" id="tryonBtn">Generate Try-On</button>
+          <p id="tryonMsg" style="margin-top:0.9rem;color:var(--text-muted);font-size:0.88rem"></p>
+        </div>
+      </form>
+      <div id="tryonResult" class="hidden" style="text-align:center;margin-top:1.8rem">
+        <h3 style="margin-bottom:1rem;color:var(--cream)">Result</h3>
+        <img id="tryonResultImg" style="max-width:340px;width:100%;border-radius:14px;border:1px solid var(--border);box-shadow:var(--shadow)">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ STYLE DNA ════ -->
+<section class="page" id="page-dna">
+  <div class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Your Signature</span>
+        <h2>Style DNA</h2>
+        <p>A living portrait of how you dress — updated as you use the app.</p>
+      </div>
+
+      <div class="dna-score">
+        <div class="dna-circle">
+          <strong id="dnaScore">—</strong>
+          <span id="dnaLabel">Score</span>
+        </div>
+      </div>
+
+      <div class="trait-bars">
+        <div class="trait"><span class="trait-name">Diversity</span><div class="trait-bar"><div class="trait-fill" id="traitDiversity" style="width:0%"></div></div><span class="trait-val" id="valDiversity">0</span></div>
+        <div class="trait"><span class="trait-name">Volume</span><div class="trait-bar"><div class="trait-fill" id="traitVolume" style="width:0%"></div></div><span class="trait-val" id="valVolume">0</span></div>
+        <div class="trait"><span class="trait-name">Creativity</span><div class="trait-bar"><div class="trait-fill" id="traitCreativity" style="width:0%"></div></div><span class="trait-val" id="valCreativity">0</span></div>
+        <div class="trait"><span class="trait-name">Consistency</span><div class="trait-bar"><div class="trait-fill" id="traitConsistency" style="width:0%"></div></div><span class="trait-val" id="valConsistency">0</span></div>
+      </div>
+
+      <p id="capsuleInsight" style="text-align:center;margin:1.8rem auto 0;max-width:420px;color:var(--text-muted);font-size:0.92rem"></p>
+
+      <div class="section-header" style="margin-top:3rem;margin-bottom:1rem">
+        <h2 style="font-size:1.7rem">Wardrobe Health</h2>
+      </div>
+      <div class="health-grid">
+        <div class="health-card"><strong id="healthPieces">0</strong><span>Pieces</span></div>
+        <div class="health-card"><strong id="healthLooks">0</strong><span>Looks</span></div>
+        <div class="health-card"><strong id="healthCats">0</strong><span>Categories</span></div>
+        <div class="health-card"><strong id="healthEvents">0</strong><span>Events</span></div>
+      </div>
+
+      <div class="section-header" style="margin-top:3rem;margin-bottom:0.8rem">
+        <h2 style="font-size:1.7rem">Style Evolution</h2>
+        <p>Your quiet history with clothes.</p>
+      </div>
+      <div class="timeline" id="styleTimeline"></div>
+
+      <div class="card" style="max-width:500px;margin:2.8rem auto 0;text-align:center">
+        <h3 class="card-title">Style Archetype</h3>
+        <p class="card-sub">Four questions. One clear portrait of how you like to dress.</p>
+        <div id="quizStart">
+          <button class="btn btn-primary" onclick="startQuiz()">Begin Quiz</button>
+        </div>
+        <div id="quizArea" class="hidden">
+          <p style="font-size:0.75rem;color:var(--text-dim);margin-bottom:0.9rem" id="quizProgress"></p>
+          <h4 id="quizQ" style="font-size:1.25rem;margin-bottom:1rem;color:var(--cream)"></h4>
+          <div id="quizOpts"></div>
+        </div>
+        <div id="quizResult" class="hidden">
+          <h3 id="archetypeName" style="font-size:1.5rem;color:var(--gold);margin-bottom:0.5rem"></h3>
+          <p id="archetypeDesc" style="color:var(--text-muted)"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ SAVED ════ -->
+<section class="page" id="page-saved">
+  <div class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Collection</span>
+        <h2>Saved Looks</h2>
+        <p>The combinations you decided were worth keeping.</p>
+      </div>
+      <div id="savedEmpty" class="empty-state">
+        <div class="icon">✧</div>
+        <h3>No looks yet</h3>
+        <p>Create one in Outfit Studio or save a Daily Look.</p>
+        <button class="btn btn-secondary" data-page="studio" style="margin-top:1rem">Go to Studio</button>
+      </div>
+      <div class="wardrobe-grid" id="savedGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ PACKING ════ -->
+<section class="page" id="page-packing">
+  <div class="section">
+    <div class="container" style="max-width:640px">
+      <div class="section-header">
+        <span class="eyebrow">Travel Ready</span>
+        <h2>Smart Packing</h2>
+        <p>Lists generated from the clothes you actually own.</p>
+      </div>
+
+      <div class="card" style="margin-bottom:2rem">
+        <h3 class="card-title">New packing list</h3>
+        <div class="form-group">
+          <label>List name</label>
+          <input class="form-control" id="packName" placeholder="e.g. Weekend in Goa">
+        </div>
+        <div class="form-group">
+          <label>Destination (optional)</label>
+          <input class="form-control" id="packDest" placeholder="City or place">
+        </div>
+        <div class="form-group">
+          <label>Number of days</label>
+          <input class="form-control" id="packDays" type="number" min="1" max="30" placeholder="3">
+        </div>
+        <button class="btn btn-primary" style="width:100%" id="createPackingBtn">Create List from Wardrobe</button>
+      </div>
+
+      <div id="packingEmpty" class="empty-state">
+        <div class="icon">▣</div>
+        <h3>No packing lists yet</h3>
+        <p>Create one above when you have a trip coming up.</p>
+      </div>
+      <div id="packingList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ PROFILE ════ -->
+<section class="page" id="page-profile">
+  <div class="section">
+    <div class="container" style="max-width:520px">
+      <div class="section-header">
+        <span class="eyebrow">Identity</span>
+        <h2>Your Profile</h2>
+        <p>Help the stylist understand you better.</p>
+      </div>
+      <div class="card">
+        <form id="profileForm">
+          <div class="form-group">
+            <label>Name</label>
+            <input class="form-control" id="profName" placeholder="How should we address you?">
+          </div>
+          <div class="form-group">
+            <label>Gender presentation</label>
+            <select class="form-control" id="profGender">
+              <option value="">Prefer not to say</option>
+              <option value="feminine">Feminine</option>
+              <option value="masculine">Masculine</option>
+              <option value="androgynous">Androgynous</option>
+              <option value="fluid">Fluid</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Age</label>
+            <input class="form-control" id="profAge" type="number" min="13" max="100" placeholder="Optional">
+          </div>
+          <div class="form-group">
+            <label>Height (cm)</label>
+            <input class="form-control" id="profHeight" type="number" placeholder="Optional">
+          </div>
+          <div class="form-group">
+            <label>Preferred style</label>
+            <select class="form-control" id="profStyle">
+              <option value="">Not sure yet</option>
+              <option value="minimal">Quiet Minimal</option>
+              <option value="classic">Timeless Classic</option>
+              <option value="creative">Creative / Eclectic</option>
+              <option value="bold">Bold & Statement</option>
+              <option value="comfortable">Comfort-first</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Notes</label>
+            <textarea class="form-control" id="profNotes" rows="3" placeholder="Fit preferences, colors you avoid, lifestyle notes…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Save Profile</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="toast-container" id="toasts"></div>
+
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
